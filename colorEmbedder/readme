@@ -1,0 +1,10 @@
+// Zipfan distribution
+  // When the number of sets is 32: 2.9 for 12; 2.9 for 14; 2.9 for 16; 2.9 for 18; 2.9 for 20; 2.9 for 22; 2.9 for 24; 2.9 for 26;
+  // When the total number of keys is 2^20, 8 sets use 1.5; 16 sets use 1.8; 32 sets use 2.2; 64 sets use 2.6; 128 sets use 3; 256 sets use 3.4; 512 sets use 3.8
+  // When the total number of keys is 2²⁴, 8 sets use 1.9; 16 sets use 2.4; 32 sets use 2.9; 64 sets use 3.4; 128 sets use 3.9; 256 sets use 4.4; 512 sets use 4.9;
+  // Normal distribution
+  // With 32 sets, 2¹² uses 4.7; 2¹⁴ uses 4.6; 2¹⁶ uses 4.7; 2¹⁸, 2²⁰, 2²², and 2²⁴ use 4.8; 2²⁶ uses 4.9
+  // When the total number of keys is 2^24, 8 sets take 2.7; 16 sets take 3.6; 32 sets take 4.9; 64 sets take 5.8; 128 sets take 6.9; 256 sets take 7.9; 512 sets take 8.9
+  // uniform case
+  // With 32 sets, 12th power uses 5.7; 14th power uses 5.7; 16th power uses 5.7; 18th power uses 5.7; 20th power uses 5.7; 22nd power uses 5.7; 24th power uses 5.7; 26th power uses 5.9;
+  // When the total number of keys is 2^24, 8 sets use 3.4; 16 sets use 4.5; 32 sets use 5.7; 64 sets use 6.8; 128 sets use 7.9; 256 sets use 8.9; 512 sets use 9.9;
