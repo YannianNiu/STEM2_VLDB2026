@@ -149,4 +149,4 @@ dclean:
 	$(RECURSIVE_CLEAN)
 
 clean: dclean
-	rm -rf $(OBJS) $(RUN_TEST_DIR)/test_stem
+	rm -rf $(OBJS) $(RUN_TEST_DIR)

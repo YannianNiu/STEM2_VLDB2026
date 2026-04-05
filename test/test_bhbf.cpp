@@ -15,10 +15,6 @@ int main() {
   uint64_t setNum = std::pow(2, 5);
   vector<uint64_t> set_size = zipfian_5_20;
 
-  // vector<uint64_t> exponential_size = generateExponential(setNum, keySize);
-  // vector<uint64_t> possion_size = generatePoisson(setNum, keySize);
-  // int num_set = zipfian_5_12.size();
-
   vector<vector<uint64_t>> multi_set(setNum);
   keySize = 0;
   uint64_t keyInit = 0;
