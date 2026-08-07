@@ -99,3 +99,29 @@ sudo ./test_sf_real2      # Evaluation of Shifting Filter on the real dataset 2
 ## ⚠️ Fair Comparison Claim
 
 We emphasize that the comparisons between STEM² and all baselines are conducted fairly. Specifically, all methods employ the same hash function, and we ensure that the synthetic datasets are generated using an identical procedure across STEM² and all baselines.
+
+---
+
+## 👥 Authors
+
+- **Yannian Niu** — [yannian.niu@uconn.edu](mailto:yannian.niu@uconn.edu)
+- **Song Han** — [song.han@uconn.edu](mailto:song.han@uconn.edu)
+- **Minmei Wang** — [minmei.wang@uconn.edu](mailto:minmei.wang@uconn.edu) (*corresponding author*)
+
+---
+
+## 📖 Citation
+
+If you find this work useful, please cite:
+
+```bibtex
+@article{stem2,
+  title={A Fast and Space-efficient Data Structure for Exact Multi-Set Membership Queries},
+  author={Niu, Yannian and Han, Song and Wang, Minmei},
+  journal={Proceedings of the VLDB Endowment},
+  volume={19},
+  number={9},
+  year={2026},
+  publisher={VLDB Endowment}
+}
+```
