@@ -116,7 +116,7 @@ If you find this work useful, please cite:
 
 ```bibtex
 @article{stem2,
-  title={A Fast and Space-efficient Data Structure for Exact Multi-Set Membership Queries},
+  title={STEM2: A Fast and Space-efficient Data Structure for Exact Multi-Set Membership Queries},
   author={Niu, Yannian and Han, Song and Wang, Minmei},
   journal={Proceedings of the VLDB Endowment},
   volume={19},
